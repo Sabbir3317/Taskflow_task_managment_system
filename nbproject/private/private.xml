@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/HP/OneDrive/Desktop/00-8/NetBeansProjects/TaskFlow/src/model/Task.java</file>
+            <file>file:/C:/Users/HP/OneDrive/Desktop/00-8/NetBeansProjects/TaskFlow/src/ui/ActiveTaskPanel.java</file>
+            <file>file:/C:/Users/HP/OneDrive/Desktop/00-8/NetBeansProjects/TaskFlow/src/ui/DashboardPanel.java</file>
+            <file>file:/C:/Users/HP/OneDrive/Desktop/00-8/NetBeansProjects/TaskFlow/src/ui/DashboardFrame.java</file>
+            <file>file:/C:/Users/HP/OneDrive/Desktop/00-8/NetBeansProjects/TaskFlow/src/Main/Main.java</file>
+            <file>file:/C:/Users/HP/OneDrive/Desktop/00-8/NetBeansProjects/TaskFlow/src/ui/LoginFrame.java</file>
+            <file>file:/C:/Users/HP/OneDrive/Desktop/00-8/NetBeansProjects/TaskFlow/src/database/DBConnection.java</file>
+            <file>file:/C:/Users/HP/OneDrive/Desktop/00-8/NetBeansProjects/TaskFlow/src/dao/TaskDAO.java</file>
+            <file>file:/C:/Users/HP/OneDrive/Desktop/00-8/NetBeansProjects/TaskFlow/src/ui/AddTaskPanel.java</file>
+            <file>file:/C:/Users/HP/OneDrive/Desktop/00-8/NetBeansProjects/TaskFlow/src/ui/CompletedTaskPanel.java</file>
+            <file>file:/C:/Users/HP/OneDrive/Desktop/00-8/NetBeansProjects/TaskFlow/src/ui/EditTaskDialog.java</file>
+            <file>file:/C:/Users/HP/OneDrive/Desktop/00-8/NetBeansProjects/TaskFlow/src/ui/SearchPanel.java</file>
+            <file>file:/C:/Users/HP/OneDrive/Desktop/00-8/NetBeansProjects/TaskFlow/src/ui/ViewTaskPanel.java</file>
+        </group>
+    </open-files>
+</project-private>
